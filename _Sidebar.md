@@ -4,5 +4,13 @@
 - [Methods](Methods)
   - [Results](Results)
   - Without learning
+    - [Canny](Canny)
+    - [Thresholding](Thresholding)
   - Partial learning
+    - [HOG](HOG)
   - With learning
+    - [SVM](SVM)
+    - [CNN](CNN)
+    - [AlexNet](AlexNet)
+    - [VGG](VGG)
+  - [Combinations](Combinations)
