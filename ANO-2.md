@@ -1,5 +1,3 @@
-# ANO2
-
 Image Analysis II. Detection of parking lot availability using multiple methods.
 
 
